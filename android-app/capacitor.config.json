@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.yellowwallpaper",
+  "appName": "The Yellow Wallpaper",
+  "webDir": "www",
+  "backgroundColor": "#C9AD4A",
+  "android": {
+    "allowMixedContent": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "the-yellow-wallpaper",
+  "productName": "The Yellow Wallpaper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Yellow Wallpaper for Windows",
+  "author": "Steve's World of Wanders",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "io.github.swowanders.yellowwallpaper",
+    "productName": "The Yellow Wallpaper",
+    "files": ["main.js", "app.json", "icon.png"],
+    "extraResources": [{ "from": "www", "to": "www" }],
+    "directories": { "output": "dist" },
+    "win": { "target": [{ "target": "portable", "arch": ["x64"] }], "icon": "icon.png" },
+    "portable": { "artifactName": "${env.EXE_NAME}.exe" }
+  }
+}
